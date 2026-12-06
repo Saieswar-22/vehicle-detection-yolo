@@ -1,7 +1,0 @@
-streamlit
-ultralytics==8.4.192
-opencv-python-headless==4.10.0.84
-numpy==1.26.4
-pandas
-Pillow
-pillow-heif
