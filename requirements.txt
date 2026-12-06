@@ -1,11 +1,7 @@
-
-streamlit>=1.36.0
-ultralytics==8.4.192
-Pillow>=10.0.0
-pillow-heif>=0.16.0
-pillow-avif-plugin>=1.4.0
-pandas>=2.0.0
 streamlit
 ultralytics==8.4.192
 numpy==1.26.4
 pandas
+Pillow
+pillow-heif
+pillow-avif-plugin
